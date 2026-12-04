@@ -1061,6 +1061,7 @@
       msinfo32: function () { openApp('sysinfo'); },
       sspipes: function () { startSaver('pipes'); },
       ssmaze: function () { startSaver('maze'); },
+      ssflwbox: function () { startSaver('flower'); },
       winword: function () { openOffice('word'); },
       excel: function () { openOffice('excel'); },
       powerpnt: function () { openOffice('powerpoint'); },
@@ -1413,7 +1414,7 @@
      Les données sont stockées dans une Firebase Realtime Database (gratuite, sans expiration), à l'adresse
      <PAUSE_DB>/pause.json . Mettez l'adresse de votre base dans PAUSE_DB ci-dessous pour que tout le groupe
      partage le même compteur (ou chacun la saisit via le lien dans l'app, elle est alors gardée dans son navigateur). */
-  var PAUSE_DB = 'https://compteur-pause-default-rtdb.europe-west1.firebasedatabase.app/';
+  var PAUSE_DB = '';
   var K_PAUSE_ID = 'xp_pause_db', K_PAUSE_CACHE = 'xp_pause_cache';
   var pauseBusy = false;
 
@@ -1635,12 +1636,12 @@
 
   /* ===================== Écran de veille (Tuyaux 3D / Labyrinthe 3D) ===================== */
   var K_SAVER = 'xp_saver';
-  var SAVERS = [['pipes', 'Tuyaux 3D'], ['maze', 'Labyrinthe 3D'], ['none', '(Aucun)']];
+  var SAVERS = [['pipes', 'Tuyaux 3D'], ['maze', 'Labyrinthe 3D'], ['flower', 'Boîte à fleurs 3D'], ['none', '(Aucun)']];
   var saver = { type: 'pipes', min: 10 };
   try {
     var _sv = JSON.parse(localStorage.getItem(K_SAVER) || 'null');
     if (_sv) {
-      if (/^(pipes|maze|none)$/.test(_sv.type)) saver.type = _sv.type;
+      if (/^(pipes|maze|flower|none)$/.test(_sv.type)) saver.type = _sv.type;
       if (+_sv.min > 0) saver.min = +_sv.min;
     }
   } catch (e) {}
