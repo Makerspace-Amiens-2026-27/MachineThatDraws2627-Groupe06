@@ -6,17 +6,9 @@ title: Équipe et rôles
 
 # Équipe et rôles
 
-<<<<<<< HEAD
 
 
-{: .a_supprimer }
-> Présentez l'équipe et la répartition des rôles, décidée **dès le début** du projet.
-> Un rôle ne veut pas dire « seul autorisé à toucher à ça » : le responsable
-> s'assure que sa partie avance, le backup peut prendre le relais en cas d'absence.
-> Voir [Constituer et organiser son équipe](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/constituer-organiser-equipe/).
 
-=======
->>>>>>> 513cff20c84a5de5e5d4d361ca891ddc4ce0563e
 ## Membres
 
 
