@@ -39,16 +39,20 @@ title: Équipe et rôles
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| Mécanique / CAO | Adrien | Samuel | Conception, impression, assemblage |
+| Électronique | Adrien | Sacha H | Schéma, câblage, PCB |
+| Logiciel / firmware | Sacha S | … | Code embarqué, tests logiciels |
+| Coordination documentation | Gemini | Groupe 6 | Cohérence du site, structure, relecture finale |
+| Coordination / planning | Groupe 6 | ... | Suivi des délais, animation des réunions |
+|Fixation feuille | Samuel |...| fixer la feuille A4 |
+| Stylo | Sacha H | Louis | Lever et baisser le stylo |
+
 
 ## Fonctionnement
 
 {: .a_modifier }
-> Quand vous réunissez-vous ? Comment communiquez-vous (messagerie, issues GitHub) ?
+> Quand vous réunissez-vous ? Comment communiquez-vous  ?
+
 > Comment tranchez-vous un désaccord technique (vote, décision du responsable de la
 > partie concernée, arbitrage par l'encadrant) ?
 
