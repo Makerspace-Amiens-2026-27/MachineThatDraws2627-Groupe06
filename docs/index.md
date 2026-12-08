@@ -26,7 +26,7 @@ Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
 
 ## Poster
 
-![Poster du projet](assets/images/poster/poster_index.png.jpg)
+![Poster du projet](assets/images/poster/poster_index.png)
 
 
 ## Vidéo
