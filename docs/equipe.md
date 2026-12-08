@@ -6,6 +6,7 @@ title: Équipe et rôles
 
 # Équipe et rôles
 
+<<<<<<< HEAD
 
 
 {: .a_supprimer }
@@ -14,17 +15,17 @@ title: Équipe et rôles
 > s'assure que sa partie avance, le backup peut prendre le relais en cas d'absence.
 > Voir [Constituer et organiser son équipe](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/constituer-organiser-equipe/).
 
+=======
+>>>>>>> 513cff20c84a5de5e5d4d361ca891ddc4ce0563e
 ## Membres
 
-{: .a_modifier }
-> Une ligne par membre. Le compte GitHub permet de relier chacun à ses contributions.
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Sacha SZESTAK | Ingénieur ++ MAX | [@Sacha-SZESTAK](https://github.com/sacha-SZESTAK) |
-| Sacha HALEZA | éboueur | [@Sacha-HALEZA](https://github.com/sachahaleza-stack) |
-| Adrien SERVANT | Coureur de marathon | [@Adrien-SERVANT](https://github.com/Adrien-Servant) |
-| Samuel MOATTI | Consommateur engagé au distributeur | [@Samuel-MOATTI](https://github.com/SamuelMOATTI) |
+| Sacha SZESTAK | Ingénieur + ou - | [@Sacha-SZESTAK](https://github.com/sacha-SZESTAK) |
+| Sacha HALEZA | Raffineur albion | [@Sacha-HALEZA](https://github.com/sachahaleza-stack) |
+| Adrien SERVANT | Coureur semi-marathon | [@Adrien-SERVANT](https://github.com/Adrien-Servant) |
+| Samuel MOATTI | Comiteur fou | [@Samuel-MOATTI](https://github.com/SamuelMOATTI) |
 | Louis DUBRAY | Etudiant | [@Louis-DUBAY](https://github.com/louis-DB) |
 
 
@@ -41,16 +42,20 @@ title: Équipe et rôles
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| Mécanique / CAO | Adrien | Samuel | Conception, impression, assemblage |
+| Électronique | Adrien | Sacha H | Schéma, câblage, PCB |
+| Logiciel / firmware | Sacha S | … | Code embarqué, tests logiciels |
+| Coordination documentation | Gemini | Groupe 6 | Cohérence du site, structure, relecture finale |
+| Coordination / planning | Groupe 6 | ... | Suivi des délais, animation des réunions |
+|Fixation feuille | Samuel |...| fixer la feuille A4 |
+| Stylo | Sacha H | Louis | Lever et baisser le stylo |
+
 
 ## Fonctionnement
 
 {: .a_modifier }
-> Quand vous réunissez-vous ? Comment communiquez-vous (messagerie, issues GitHub) ?
+> Quand vous réunissez-vous ? Comment communiquez-vous  ?
+
 > Comment tranchez-vous un désaccord technique (vote, décision du responsable de la
 > partie concernée, arbitrage par l'encadrant) ?
 
