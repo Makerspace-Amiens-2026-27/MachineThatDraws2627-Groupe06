@@ -6,6 +6,8 @@ title: Équipe et rôles
 
 # Équipe et rôles
 
+
+
 {: .a_supprimer }
 > Présentez l'équipe et la répartition des rôles, décidée **dès le début** du projet.
 > Un rôle ne veut pas dire « seul autorisé à toucher à ça » : le responsable

@@ -13,7 +13,8 @@ permalink: /
 Notre machine a dessin est unique, personne ne peut rivaliser, elle peut dessiner tous dessins, images, textes et bien d'autres.
 
 {: .warning }
->**Vous êtes nul en dessin ?** Nous avons la solution ultime pour vous : Achetez notre superbre **Dessinator 2000**.
+>**Vous êtes nul en dessin ?** <br/> Nous avons la solution **ULTIME** pour vous : <br/>
+>Achetez notre superbre **Dessinator 2000**.
 
 Son but est de rendre accessible la création artistique et permettre à tout utilisateur de libérer sa créativité.
 
