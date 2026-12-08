@@ -10,8 +10,14 @@ permalink: /
 # Dessinator 2000
 
 
-Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
-À qui est-il destiné ? Quel problème cherche-t-il à résoudre ?
+Notre machine a dessin est unique, personne ne peut rivaliser, elle peut dessiner tous dessins, images, textes et bien d'autres.
+
+{: .warning }
+>**Vous êtes nul en dessin ?** Nous avons la solution ultime pour vous : Achetez notre superbre **Dessinator 2000**.
+
+Son but est de rendre accessible la création artistique et permettre à tout utilisateur de libérer sa créativité.
+
+**Sacha SZESTAK - 2026**
 
 [Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Notre projet sur Onshape](https://cad.onshape.com/documents/eb018d09dc54c2fadac24e96/w/1578f70ff87210c568a8d591/e/b4e26a952c710b7e93cb7ce3?renderMode=0&uiState=6ac4bd92a34aa999c9fa541b){: .btn .fs-5 .mb-4 .mb-md-0 }
