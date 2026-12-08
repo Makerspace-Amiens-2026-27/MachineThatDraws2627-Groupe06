@@ -11,10 +11,10 @@ title: Équipe et rôles
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Sacha SZESTAK | Ingénieur ++ MAX | [@Sacha-SZESTAK](https://github.com/sacha-SZESTAK) |
-| Sacha HALEZA | éboueur | [@Sacha-HALEZA](https://github.com/sachahaleza-stack) |
-| Adrien SERVANT | Coureur de marathon | [@Adrien-SERVANT](https://github.com/Adrien-Servant) |
-| Samuel MOATTI | Consommateur engagé au distributeur | [@Samuel-MOATTI](https://github.com/SamuelMOATTI) |
+| Sacha SZESTAK | Ingénieur + ou - | [@Sacha-SZESTAK](https://github.com/sacha-SZESTAK) |
+| Sacha HALEZA | Raffineur albion | [@Sacha-HALEZA](https://github.com/sachahaleza-stack) |
+| Adrien SERVANT | Coureur semi-marathon | [@Adrien-SERVANT](https://github.com/Adrien-Servant) |
+| Samuel MOATTI | Comiteur fou | [@Samuel-MOATTI](https://github.com/SamuelMOATTI) |
 | Louis DUBRAY | Etudiant | [@Louis-DUBAY](https://github.com/louis-DB) |
 
 
