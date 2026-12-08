@@ -1,10 +1,14 @@
 # Dessinator 2000
 
-> [!IMPORTANT]
-> **À modifier** : Le nom est arbitraire et voué à etre changé.
-> Je l'ai mis temporairement pour des tests (Sacha S).
 
-Une phrase qui explique ce que fait le projet et pour qui.
+Notre machine a dessin est unique, personne ne peut rivaliser, elle peut dessiner tous dessins, images, textes et bien d'autres.
+
+{: .warning }
+>**Vous êtes nul en dessin ?** Nous avons la solution ultime pour vous : Achetez notre superbre **Dessinator 2000**.
+
+Son but est de rendre accessible la création artistique et permettre à tout utilisateur de libérer sa créativité.
+
+**Sacha SZESTAK - 2026**
 
 - **Documentation :** [site du projet](https://makerspace-amiens-2026-27.github.io/MachineThatDraws2627-Groupe06/) (sources dans [`docs/`](docs/))
 - **Fichiers du projet :** [`project/`](project/) (CAO, électronique, code)
